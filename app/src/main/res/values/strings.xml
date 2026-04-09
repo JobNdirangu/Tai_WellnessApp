@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Tai_WellnessApp</string>
+    <string name="recipes">
+        Healthy Recipes\n\n1.
+        Fruit Salad\nA mix of fresh fruits like bananas, apples, and oranges.\n\n2.
+        Grilled Chicken\nLow-fat grilled chicken served with vegetables.\n\n3.
+        Vegetable Stir Fry\nCarrots, broccoli, and peppers cooked lightly.\n\n4.
+        Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+        Avocado Toast\nWhole grain bread topped with avocado.\n\n6.
+        Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+        Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+        Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+        Baked Fish\nFish baked with lemon and spices.\n\n10.
+        Greek Yogurt with Honey\nGood for digestion and very nutritious.
+    </string>
+
+    <string name="meditation">
+        Meditation\n\n1.
+        Deep Breathing\nSit comfortably and focus on slow, deep breaths.\n\n2.
+        Mindfulness Meditation\nPay attention to the present moment without judgment.\n\n3.
+        Body Scan\nFocus on each part of your body and release tension.\n\n4.
+        Guided Meditation\nFollow a recorded voice to help you relax and focus.\n\n5.
+        Loving-Kindness Meditation\nSend positive thoughts to yourself and others.\n\n6.
+        Mantra Meditation\nRepeat a calming word or phrase silently.\n\n7.
+        Visualization\nImagine peaceful scenes like beaches or forests.\n\n8.
+        Walking Meditation\nWalk slowly and focus on each step.\n\n9.
+        Chakra Meditation\nFocus on energy centers in your body.\n\n10.
+        Gratitude Meditation\nReflect on things you are thankful for.
+    </string>
+
+    <string name="hydration">
+        Hydration Reminder\n\n1.
+        Drink Water Regularly\nTake small sips every 30–60 minutes.\n\n2.
+        Start Your Day with Water\nDrink a glass of water after waking up.\n\n3.
+        Carry a Water Bottle\nKeep water with you throughout the day.\n\n4.
+        Set Timed Reminders\nUse alerts to remind you to drink water.\n\n5.
+        Eat Water-Rich Foods\nFruits like watermelon and oranges help hydration.\n\n6.
+        Drink Before You Feel Thirsty\nDon’t wait until you are dehydrated.\n\n7.
+        Monitor Urine Color\nLight color usually means good hydration.\n\n8.
+        Hydrate During Exercise\nDrink water before, during, and after workouts.\n\n9.
+        Limit Sugary Drinks\nReduce soda and replace with water.\n\n10.
+        Track Daily Intake\nAim for 6–8 glasses or more depending on your needs.
+    </string>
+
+    <string name="exercise">
+        Exercise Guide\n\n1.
+        Walking\nA simple and effective way to stay active every day.\n\n2.
+        Running\nImproves cardiovascular health and burns calories.\n\n3.
+        Push-Ups\nStrengthens chest, shoulders, and arms.\n\n4.
+        Squats\nBuilds leg strength and improves balance.\n\n5.
+        Plank\nCore exercise that strengthens the abdomen.\n\n6.
+        Jump Rope\nGreat for cardio and coordination.\n\n7.
+        Cycling\nImproves endurance and leg strength.\n\n8.
+        Yoga\nEnhances flexibility, balance, and relaxation.\n\n9.
+        Stretching\nReduces muscle tension and prevents injury.\n\n10.
+        Burpees\nFull-body exercise that boosts strength and stamina.
+    </string>
+
+    <string name="motivation">
+        Motivation\n\n1.
+        Stay Consistent\nSmall efforts every day lead to big results.\n\n2.
+        Believe in Yourself\nYou are capable of more than you think.\n\n3.
+        Set Clear Goals\nKnow what you want and work towards it daily.\n\n4.
+        Keep Moving Forward\nProgress is progress, no matter how small.\n\n5.
+        Learn from Failure\nMistakes are lessons, not the end.\n\n6.
+        Stay Positive\nYour mindset shapes your success.\n\n7.
+        Take Action\nDreams only work when you do.\n\n8.
+        Be Patient\nSuccess takes time—trust the process.\n\n9.
+        Focus on Growth\nAlways aim to improve yourself.\n\n10.
+        Never Give Up\nPersistence is the key to success.
+    </string>
+
+    <string name="goals">
+        Goals Setting\n\n1.
+        Define Your Goals\nClearly identify what you want to achieve.\n\n2.
+        Make Them Specific\nSet clear and detailed goals.\n\n3.
+        Set Realistic Targets\nEnsure your goals are achievable.\n\n4.
+        Break into Steps\nDivide big goals into smaller tasks.\n\n5.
+        Set Deadlines\nGive yourself a timeline to stay focused.\n\n6.
+        Track Progress\nMonitor your achievements regularly.\n\n7.
+        Stay Committed\nBe dedicated even when it gets tough.\n\n8.
+        Adjust When Needed\nBe flexible and improve your plan.\n\n9.
+        Celebrate Small Wins\nReward yourself for progress made.\n\n10.
+        Stay Focused\nAvoid distractions and keep your eyes on the goal.
+    </string>
+
+    <string name="progress">
+        Progress Tracking\n\n1.
+        Set Clear Milestones\nBreak your journey into achievable steps.\n\n2.
+        Track Daily Activities\nRecord what you do each day.\n\n3.
+        Measure Results\nCompare your progress over time.\n\n4.
+        Stay Consistent\nRegular effort leads to visible results.\n\n5.
+        Review Weekly\nCheck what worked and what didn’t.\n\n6.
+        Learn and Improve\nAdjust your approach based on results.\n\n7.
+        Stay Motivated\nRemind yourself why you started.\n\n8.
+        Celebrate Progress\nAcknowledge even small achievements.\n\n9.
+        Overcome Setbacks\nDon’t give up when facing challenges.\n\n10.
+        Keep Moving Forward\nProgress is better than perfection.
+    </string>
+</resources>
